@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="slider.js"></script>
+  
+<body>
+  <!--
+  <div style="background-color: yellow; padding: 10px; font-weight: bold; text-align: center;">
+    ⚠️ This is a <strong>frontend-only educational clone</strong> of Amazon. No data is collected. Built by Satyam for learning purposes.
+  </div>
+  -->
+  <header>
+    <div class="navbar">
+      <div class="nav-logo border">
+        <div class="logo" style="color: white; font-size: 1.5rem; font-weight: bold;">MyShop Clone</div>
+      </div>
+
+      <div class="nav-address border">
+        <p class="add-first">Deliver to</p>
+        <div class="add-icon">
+          <i class="fa-solid fa-location-dot"></i>
+          <p class="add-second">India</p>
+        </div>
+      </div>
+
+      <div class="nav-search">
+        <select class="search-select">
+          <option>All</option>
+        </select>
+        <input placeholder="Search MyShop Clone" class="search-input" />
+        <div class="search-icon">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+      <div class="nav-signin border">
+        <p><span>Demo Sign-in</span></p>
+        <p class="nav-second">Non-functional</p>
+      </div>
+
+      <div class="nav-return border">
+        <p><span>Returns</span></p>
+        <p class="nav-second">& Orders</p>
+      </div>
+
+      <div class="nav-cart border">
+        <i class="fa-solid fa-cart-arrow-down"></i>
+        <span>Cart (Demo)</span>
+      </div>
+    </div>
+
+    <!-- Side Menu -->
+
+
+<div class="side-menu" id="sideMenu">
+  <div class="side-menu-header">
+    <h3>Hello, User</h3>
+    <span id="closeMenu">&times;</span>
+  </div>
+  <ul>
+    <li>Grocery </li> 
+    <li>Beauty & Personal Care</li>  
+    <li>Appliances</li>  
+    <li>Toys & Games</li>
+    <li>Sports & Fitness </li>
+    <li>Amazon Mini TV</li>
+    <li>Gift Cards </li>
+    <li>Prime Membership</li>
+    <li>Pet Supplies  </li>
+    <li>Automotive </li>
+<li>Furniture  </li>
+  <li>Men's Clothing</li>
+  <li>Women's Clothing</li>
+ <li>Baby Products </li>
+<li>Tools & Home Improvement</li>  
+  <li>Office Supplies</li>
+  <li>Health & Wellness</li>
+ <li>Music & Instruments </li>
+  <li>Travel Accessories</li>
+  </ul>
+</div>
+
+    <div class="panel">
+  <div class="panel-all">
+    <i class="fa-solid fa-bars"></i>
+    <span>All</span>
+  </div>
+
+  <div class="panel-ops">
+    <a href="todays-deals.html" class="gift-link border">Today's Deals</a>
+    <a href="customer-service.html" class="gift-link border">Customer Service</a>
+    <a href="registry.html" class="gift-link border">Registry</a>
+    <a href="giftcards.html" class="gift-link border">Gift Cards</a>
+    <a href="sell.html" class="gift-link border">Sell</a>
+  </div>
+
+  <div class="panel-deals">
+    <p>Shop deals in Electronics</p>
+  </div>
+</div>
+  </header>
+
+
+  <!-- hero section -->
+
+
+  <!-- Hero Section -->
+<!-- Hero Section -->
+<div class="hero-section">
+  <div class="slider-container">
+    <button class="slider-btn left" onclick="prevSlide()">&#10094;</button>
+    <div class="slider" id="slider">
+      <img class="slide" src="hero1.webp" alt="hero1.webp">
+      <img class="slide" src="hero2.webp" alt="hero2.webp">
+      <img class="slide" src="hero3.webp" alt="hero3.webp">
+      <img class="slide" src="starting 249.jpg" alt="Starting 249">
+      <img class="slide" src="under 299.jpg" alt="Under 299">
+    </div>
+    <button class="slider-btn right" onclick="nextSlide()">&#10095;</button>
+  </div>
+</div>
+<div class="promo-header-bar">
+  <p>You are on amazon.com. You can also shop on Amazon India for millions of products with fast local delivery. <a Click here to go to amazon.in></a></p>
+</div>
+    <div class="promo-boxes">
+      <!-- Electronics Box -->
+      <div class="promo-box" style="background-color: #dbeffd;">
+        <div class="box-content">
+          <h2>Up to 75% off | Electronics & Accessories</h2>
+        </div>
+        <div style="text-align: center;">
+          <img src="electronics.jpg" alt="Electronics" style="width: 90%; height: 200px; object-fit: contain; margin: auto;">
+          <p>Electronics & Accessories</p>
+        </div>
+        <div class="box-content" style="text-align: left; padding-left: 10px;">
+          <a href="#" style="font-size: 0.9rem; color: #007185; display: inline-block; margin-bottom: 10px;">See all offers</a>
+        </div>
+      </div>
+
+      <!-- Home Appliances Box -->
+      <div class="promo-box" style="background-color: #d5f2d5;">
+        <div class="box-content">
+          <h2>Up to 80% off | Home, kitchen & more</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px;">
+          <div style="text-align: center;">
+            <img src="kitchen1.jpg" alt="Kitchen Item 1" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Kitchen Appliances</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="kitchen2.jpg" alt="Kitchen Item 2" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Home Decor</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="kitchen3.jpg" alt="Kitchen Item 3" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Furniture</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="kitchen4.jpg" alt="Kitchen Item 4" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Home Improvement</p>
+          </div>
+        </div>
+        <div class="box-content" style="text-align: left; padding-left: 10px;">
+          <a href="#" style="font-size: 0.9rem; color: #007185; display: inline-block; margin-bottom: 10px;">See all deals</a>
+        </div>
+      </div>
+
+      <!-- Buy Now Box -->
+      <div class="promo-box" style="background-color: #fff4c5;">
+        <div class="box-content">
+          <h2>Up to 65% off | Offers on home appliances</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 10px;">
+          <div style="text-align: center;">
+            <img src="homeappliances0.jpg" alt="home appliacnces 0" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Washing Machine</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="homeappliances1.jpg" alt="home appliacnces 1" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Refrigerators</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="homeappliances2.jpg" alt="home appliacnces 2" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Air Conditioners</p>
+          </div>
+          <div style="text-align: center;">
+            <img src="homeappliances3.jpg" alt="home appliacnces 3" style="width: 100px; height: 100px; object-fit: contain;">
+            <p>Chimneys</p>
+          </div>
+        </div>
+        <div class="box-content" style="text-align: left; padding-left: 10px;">
+          <a href="#" style="font-size: 0.9rem; color: #007185; display: inline-block; margin-bottom: 10px;">See all deals</a>
+        </div>
+      </div>
+
+      <div class="promo-box" style="background-color: #fceae8;">
+        <div class="box-content">
+          <h2>Sign in for your best experience</h2>
+        </div>
+        <div style="text-align: center;">
+          <img src="iphone.jpg" alt="Buy Now iPhone" style="width: 90%; height: 200px; object-fit: contain; margin: auto;">
+          <p>For the Best Experience</p>
+        </div>
+        <div class="box-content" style="text-align: left; padding-left: 10px;">
+          <a href="#" style="font-size: 0.9rem; background-color: #ffd814; padding: 8px 16px; border-radius: 4px; display: inline-block; color: #111;">Sign in securely</a>
+        </div>
+      </div>
+    </div>
+
+  <!-- box section  -->
+
+
+  <div class="shop-section" style="margin-top: 220px;">
+    <div class="box">
+      <div class="box-content">
+        <h2>Health & Personal Care</h2>
+        <div class="box-img" style="background-image: url('box1_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box-content">
+        <h2>Clothes</h2>
+        <div class="box-img" style="background-image: url('box2_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Furniture</h2>
+        <div class="box-img" style="background-image: url('box3_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Devices</h2>
+        <div class="box-img" style="background-image: url('box4_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Makeup</h2>
+        <div class="box-img" style="background-image: url('box5_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Pet Cares</h2>
+        <div class="box-img" style="background-image: url('box6_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>New Arrival in Toys</h2>
+        <div class="box-img" style="background-image: url('box7_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="box-content">
+        <h2>Discover Fashion Trends</h2>
+        <div class="box-img" style="background-image: url('box8_image.jpg');"></div>
+        <p>See more</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- upto 40% off -->
+   <!-- Flagship Phones Deal Section -->
+<div class="flagship-deals-section">
+  <h2 class="section-heading">Up to 40% off | Best flagship phones on sale <a href="#">Explore more</a></h2>
+  <div class="flagship-box-container">
+    <div class="flagship-box">
+      <div class="image-placeholder">
+        <img src="IQOO 13.jpeg" alt="iQOO 13" style="width: 100%; height: 140px; object-fit: contain; border-radius: 6px;" />
+      </div>
+      <p>iQOO 13</p>
+    </div>
+    <div class="flagship-box">
+      <div class="image-placeholder">
+        <img src="samsungs24.webp" alt="Samsung Galaxy S24 Ultra" style="width: 100%; height: 140px; object-fit: contain; border-radius: 6px;" />
+      </div>
+      <p>Samsung Galaxy S24 Ultra</p>
+    </div>
+    <div class="flagship-box">
+      <div class="image-placeholder">
+        <img src="oneplus13R.webp" alt="OnePlus 13R" style="width: 100%; height: 140px; object-fit: contain; border-radius: 6px;" />
+      </div>
+      <p>OnePlus 13R</p>
+    </div>
+    <div class="flagship-box">
+      <div class="image-placeholder">
+        <img src="xiami13CIVI.webp" alt="Xiaomi 14 CIVI" style="width: 100%; height: 140px; object-fit: contain; border-radius: 6px;" />
+      </div>
+      <p>Xiaomi 14 CIVI</p>
+    </div>
+    <div class="flagship-box">
+      <div class="image-placeholder">
+        <img src="oneplus13S.webp" alt="OnePlus 13S" style="width: 100%; height: 140px; object-fit: contain; border-radius: 6px;" />
+      </div>
+      <p>OnePlus 13S</p>
+    </div>
+    <div class="flagship-box">
+      <div class="image-placeholder">
+        <img src="iphon.webp" alt="iPhone 15" style="width: 100%; height: 140px; object-fit: contain; border-radius: 6px;" />
+      </div>
+      <p>Iphone 15</p>
+    </div>
+  </div>
+</div>
+  
+  <!-- Footer -->
+  <footer>
+
+    <!-- panel1  -->
+
+    <div class="foot-panel1">
+      Back to top
+    </div>
+
+    <!-- panel2 -->
+
+    <div class="foot-panel2">
+      <ul>
+        <p>Get to Know Us</p>
+        <a>Careers</a>
+        <a>Blog</a>
+        <a>Investor Relations</a>
+        <a>Amazon Science</a>
+        <a>Press Releases</a>
+        <a>Amazon Devices</a>
+      </ul>
+      <ul>
+        <p>Make Money with Us</p>
+        <a>Sell on Amazon</a>
+        <a>Sell under Amazon Accelerator</a>
+        <a>Become an Affiliate</a>
+        <a>Advertise Your Products</a>
+        <a>Self-Publish with Us</a>
+        <a>Amazon Global Selling</a>
+        <a>Fulfillment by Amazon</a>
+      </ul>
+      <ul>
+        <p>Amazon Payment Products</p>
+        <a>Amazon Business Card</a>
+        <a>Shop with Points</a>
+        <a>Reload Your Balance</a>
+        <a>Amazon Currency Converter</a>
+        <a>Amazon Pay</a>
+        <a>Credit Card Marketplace</a>
+      </ul>
+      <ul>
+        <p>Let Us Help You</p>
+        <a>Your Account</a>
+        <a>Shipping Rates & Policies</a>
+        <a>Returns & Replacements</a>
+        <a>Help</a>
+        <a>Manage Your Content and Devices</a>
+        <a>Amazon Assistant</a>
+      </ul>
+    </div>
+
+    <!-- panel3  -->
+     
+    <div class="foot-panel3" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+      <div class="logo" style="color: white; font-size: 1.5rem; font-weight: bold; margin-bottom: 10px;">MyShop Clone</div>
+      <div class="language-bar" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; font-size: 0.75rem;">
+        <span>English</span>
+        <span>हिन्दी</span>
+        <span>தமிழ்</span>
+        <span>తెలుగు</span>
+        <span>ಕನ್ನಡ</span>
+        <span>മലയാളം</span>
+        <span>বাংলা</span>
+        <span>मराठी</span>
+        <span>ગુજરાતી</span>
+        <span>ਪੰਜਾਬੀ</span>
+        <span>اردو</span>
+        <span>ଓଡ଼ିଆ</span>
+        <span>অসমীয়া</span>
+        <span>नेपाली</span>
+        <span>संस्कृत</span>
+      </div>
+    </div>
+
+
+    <!-- panel4 -->
+    <div class="foot-panel4">
+      <div class="pages" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; padding: 10px 0;">
+        <ul>
+        <a>AbeBooks<br><small>Books, art & collectibles</small></a>
+        <a>Amazon Web Services<br><small>Scalable Cloud Computing Services</small></a>
+        </ul>
+        <ul>
+        <a>Audible<br><small>Download Audio Books</small></a>
+        <a>IMDb<br><small>Movies, TV & Celebrities</small></a>
+        </ul>
+        <ul>
+        <a>Shopbop<br><small>Designer Fashion Brands</small></a>
+        <a>Amazon Business<br><small>Everything For Your Business</small></a>
+        </ul>
+        <ul>
+        <a>Prime Now<br><small>2-Hour Delivery on Everyday Items</small></a>
+        <a>Amazon Prime Music<br><small>100 million songs, ad-free<br>Over 15 million podcast episodes.</small></a>
+        </ul>
+       </div>
+    </div>
+    <div class="footer-bottom" style="text-align: center; padding: 15px; font-size: 0.75rem; color: #ccc;">
+      © 2025 MyShop Clone — Educational Use Only
+    </div>
+  </footer>
+
+
+  <script>
+  const panelAll = document.querySelector('.panel-all');
+  const sideMenu = document.getElementById('sideMenu');
+  const closeMenu = document.getElementById('closeMenu');
+
+  panelAll.addEventListener('click', () => {
+    sideMenu.classList.add('active');
+  });
+
+  closeMenu.addEventListener('click', () => {
+    sideMenu.classList.remove('active');
+  });
+</script>
+
+
+</body>
+</html>
