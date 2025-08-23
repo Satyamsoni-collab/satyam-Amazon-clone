@@ -34,10 +34,10 @@ It replicates the design and layout of Amazon’s homepage for **learning and pr
 
 ## 📂 File Structure
 Amazon clone/
-├── index.html       # Main HTML file
-├── style.css        # Styling and layout
-├── slider.js        # JavaScript for slider & menu
-└── README.md        # Project documentation
+├── index.html   # Main HTML file
+├── style.css    # Styling and layout
+├── slider.js    # JavaScript for slider & menu
+└── README.md    # Project documentation
 
 ---
 
