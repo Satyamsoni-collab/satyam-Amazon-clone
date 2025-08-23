@@ -25,10 +25,10 @@ It replicates the design and layout of Amazon’s homepage for **learning and pr
 ---
 
 ## 🛠️ Tech Stack
-- **HTML5** – Structure  
-- **CSS3** – Styling & layout (responsive design)  
-- **JavaScript (ES6)** – Interactivity (slider, side menu)  
-- **Font Awesome** – Icons  
+- HTML5 – Structure  
+- CSS3 – Styling & layout (responsive design)  
+- JavaScript (ES6)** – Interactivity (slider, side menu)  
+- Font Awesome – Icons  
 
 ---
 
